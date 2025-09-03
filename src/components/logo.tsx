@@ -1,32 +1,17 @@
 import * as React from "react"
 import { cn } from "@/lib/utils"
+import { HandHeart } from "lucide-react"
 
-export function Logo({ className }: React.SVGProps<SVGSVGElement>) {
+export function Logo({ className }: React.HTMLAttributes<HTMLDivElement>) {
   return (
-    <svg
-      xmlns="http://www.w3.org/2000/svg"
-      viewBox="0 0 100 25"
-      className={cn("fill-current", className)}
-      aria-label="FEM Logo"
-    >
-      <text
-        x="0"
-        y="20"
-        fontFamily="'Belleza', 'sans-serif'"
-        fontSize="24"
-        className="text-primary"
+    <div className={cn("flex items-center gap-2", className)} aria-label="FEM Logo">
+      <HandHeart className="h-full w-auto text-primary" />
+      <span
+        style={{ fontFamily: "'Belleza', 'sans-serif'"}}
+        className="text-2xl text-primary"
       >
         FEM
-      </text>
-      <text
-        x="48"
-        y="20"
-        fontFamily="'Alegreya', 'serif'"
-        fontSize="16"
-        className="text-foreground"
-      >
-        Support
-      </text>
-    </svg>
+      </span>
+    </div>
   );
 }
