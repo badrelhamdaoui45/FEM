@@ -5,7 +5,7 @@ import Image from 'next/image';
 
 export default function AboutPage() {
   const teamMembers = [
-    { name: 'Alice Dubois', role: 'Fondatrice & Présidente', avatar: 'https://picsum.photos/100/100?random=1', hint: 'woman portrait' },
+    { name: 'Alice Dubois', role: 'Fondatrice & Présidente', avatar: '/PRO1.jpeg', hint: 'woman portrait' },
     { name: 'Béatrice Martin', role: 'Coordinatrice des Événements', avatar: 'https://picsum.photos/100/100?random=2', hint: 'person smiling' },
     { name: 'Chloé Bernard', role: 'Responsable des Partenariats', avatar: 'https://picsum.photos/100/100?random=3', hint: 'professional woman' },
   ];
