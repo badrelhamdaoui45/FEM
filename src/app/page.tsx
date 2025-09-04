@@ -43,7 +43,7 @@ export default function Home() {
             </div>
             <div className="relative h-80 w-full overflow-hidden rounded-xl shadow-xl">
               <Image
-                src="https://picsum.photos/600/400"
+                src="/activity1.jpeg"
                 alt="Femmes souriantes participant à un atelier"
                 layout="fill"
                 objectFit="cover"
