@@ -28,7 +28,7 @@ export default function AboutPage() {
           <div className="grid grid-cols-1 gap-12 lg:grid-cols-2 lg:gap-24 items-center">
             <div className="relative h-[400px] w-full overflow-hidden rounded-xl shadow-lg">
               <Image 
-                src="/groupe-women-selfie.jpeg"
+                src="/A1.jpeg"
                 alt="Groupe de femmes discutant joyeusement"
                 layout="fill"
                 objectFit="cover"
