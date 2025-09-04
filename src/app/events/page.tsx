@@ -1,3 +1,4 @@
+
 "use client";
 
 import { useState } from 'react';
@@ -25,7 +26,7 @@ const events = [
     time: "19:00 - 20:30",
     location: "Siège de FEM, 3 rue Verte",
     description: "Un espace pour échanger et trouver des solutions ensemble sur le thème de la charge mentale.",
-    image: "https://picsum.photos/400/250?random=2",
+    image: "/A1.jpeg",
     aiHint: "support group"
   },
   {
