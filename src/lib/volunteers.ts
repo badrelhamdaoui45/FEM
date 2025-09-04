@@ -40,7 +40,7 @@ export const volunteers: Volunteer[] = [
     id: 'FM546', 
     name: 'Nathalie Robiquet', 
     role: 'Bénévole Accueil', 
-    avatar: 'https://picsum.photos/100/100?random=5',
+    avatar: '/pro-headshoot.jpeg',
     hint: 'woman professional'
   },
 ];
