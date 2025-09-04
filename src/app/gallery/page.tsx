@@ -9,9 +9,6 @@ const galleryImages = [
   { src: '/A4.jpeg', alt: 'Conférence sur l\'entrepreneuriat', hint: 'business conference' },
   { src: '/A5.jpeg', alt: 'Atelier de yoga et méditation', hint: 'yoga meditation' },
   { src: '/activity1.jpeg', alt: 'Communauté de femmes', hint: 'women community' },
-  { src: '/PRO1.jpeg', alt: 'Portrait de Alice Dubois', hint: 'woman portrait' },
-  { src: '/PRO2.jpeg', alt: 'Portrait de Béatrice Martin', hint: 'person smiling' },
-  { src: '/PRO3.jpeg', alt: 'Portrait de Chloé Bernard', hint: 'professional woman' },
   { src: '/pro-headshoot.jpeg', alt: 'Portrait de Nathalie Robiquet', hint: 'woman professional' },
 ];
 
