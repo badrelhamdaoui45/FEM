@@ -36,7 +36,7 @@ const events = [
     time: "Toute la journée",
     location: "Le Sél, Le Havre",
     description: "Vernissage d'une exposition mettant en lumière le talent des femmes artistes de la région.",
-    image: "https://picsum.photos/400/250?random=3",
+    image: "/A3.jpeg",
     aiHint: "art exhibition"
   },
   {
