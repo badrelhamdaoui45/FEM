@@ -20,6 +20,7 @@ const navLinks = [
   { href: "/about", label: "À Propos" },
   { href: "/events", label: "Événements" },
   { href: "/resources", label: "Ressources" },
+  { href: "/gallery", label: "Galerie" },
   { href: "/volunteers", label: "Bénévoles" },
   { href: "/contact", label: "Contact" },
 ];
