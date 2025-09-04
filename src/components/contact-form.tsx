@@ -1,3 +1,4 @@
+
 "use client";
 
 import { zodResolver } from "@hookform/resolvers/zod";
@@ -35,7 +36,7 @@ const formSchema = z.object({
   email: z.string().email({
     message: "Veuillez entrer une adresse email valide.",
   }),
-  subject: z.enum(["inquiry", "volunteer", "donation", "other"], {
+  subject: z.enum(["inquiry", "volunteer", "other"], {
     errorMap: () => ({ message: "Veuillez sélectionner un sujet." }),
   }),
   message: z.string().min(10, {
@@ -144,7 +145,6 @@ export function ContactForm() {
                     <SelectContent>
                       <SelectItem value="inquiry">Question générale</SelectItem>
                       <SelectItem value="volunteer">Devenir bénévole</SelectItem>
-                      <SelectItem value="donation">Faire un don</SelectItem>
                       <SelectItem value="other">Autre</SelectItem>
                     </SelectContent>
                   </Select>

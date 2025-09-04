@@ -100,7 +100,7 @@ export function Header() {
           </div>
           <nav className="flex items-center">
             <Button asChild>
-              <Link href="/contact">Faire un don</Link>
+              <Link href="/donate">Faire un don</Link>
             </Button>
           </nav>
         </div>

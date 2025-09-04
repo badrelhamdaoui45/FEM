@@ -12,7 +12,7 @@ const FormState = z.object({
 const contactSchema = z.object({
   name: z.string().min(2),
   email: z.string().email(),
-  subject: z.enum(["inquiry", "volunteer", "donation", "other"]),
+  subject: z.enum(["inquiry", "volunteer", "other"]),
   message: z.string().min(10),
 });
 
@@ -69,6 +69,40 @@ export async function submitVolunteerFormAction(
   // Simulate network delay
   await new Promise(resolve => setTimeout(resolve, 1000));
 
+  return {
+    success: true,
+  };
+}
+
+
+const donationSchema = z.object({
+  name: z.string().min(2),
+  email: z.string().email(),
+  amount: z.coerce.number().positive(),
+});
+
+export async function submitDonationFormAction(
+  formData: FormData
+): Promise<z.infer<typeof FormState>> {
+  const rawFormData = Object.fromEntries(formData.entries());
+  const parsed = donationSchema.safeParse(rawFormData);
+
+  if (!parsed.success) {
+    console.log(parsed.error.flatten().fieldErrors);
+    return {
+      success: false,
+      error: 'Données du formulaire invalides. Veuillez vérifier le montant et vos informations.',
+    };
+  }
+
+  // In a real application, this would trigger a payment gateway (Stripe, etc.)
+  console.log('New donation initiated:', parsed.data);
+
+  // Simulate payment processing
+  await new Promise(resolve => setTimeout(resolve, 1500));
+  
+  // Here you would confirm the payment was successful before returning success
+  
   return {
     success: true,
   };
