@@ -19,7 +19,7 @@ export const volunteers: Volunteer[] = [
     id: 'FEM002', 
     name: 'Béatrice Martin', 
     role: 'Coordinatrice des Événements', 
-    avatar: 'https://picsum.photos/100/100?random=2',
+    avatar: '/PRO2.jpeg',
     hint: 'person smiling'
   },
   { 
