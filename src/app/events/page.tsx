@@ -16,7 +16,7 @@ const events = [
     time: "18:00 - 20:00",
     location: "Maison des associations, Montivilliers",
     description: "Libérez votre imagination et partagez vos écrits dans une ambiance conviviale.",
-    image: "/A1.jpeg",
+    image: "/A2.jpeg",
     aiHint: "writing workshop"
   },
   {
