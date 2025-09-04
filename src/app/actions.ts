@@ -1,41 +1,7 @@
 
 'use server';
 
-import { generateSuccessStory } from '@/ai/flows/generate-success-story';
 import { z } from 'zod';
-
-const GenerateStoryState = z.object({
-  successStory: z.string(),
-  error: z.string(),
-});
-
-export async function generateStoryAction(
-  prevState: z.infer<typeof GenerateStoryState>,
-  formData: FormData
-) {
-  const testimonials = formData.get('testimonials');
-
-  if (!testimonials || typeof testimonials !== 'string' || testimonials.trim().length < 10) {
-    return {
-      successStory: '',
-      error: 'Veuillez fournir des témoignages significatifs.',
-    };
-  }
-
-  try {
-    const result = await generateSuccessStory({ testimonials });
-    return {
-      successStory: result.successStory,
-      error: '',
-    };
-  } catch (error) {
-    console.error('Error generating success story:', error);
-    return {
-      successStory: '',
-      error: "Une erreur est survenue lors de la génération de l'histoire. Veuillez réessayer.",
-    };
-  }
-}
 
 
 const FormState = z.object({

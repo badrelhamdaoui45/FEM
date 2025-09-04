@@ -21,7 +21,6 @@ const navLinks = [
   { href: "/events", label: "Événements" },
   { href: "/resources", label: "Ressources" },
   { href: "/volunteers", label: "Bénévoles" },
-  { href: "/success-stories", label: "Histoires de Succès" },
   { href: "/contact", label: "Contact" },
 ];
 
