@@ -46,7 +46,7 @@ const events = [
     time: "18:30 - 20:00",
     location: "CCI Seine Estuaire, Le Havre",
     description: "Des entrepreneuses locales partagent leurs parcours et leurs conseils pour se lancer.",
-    image: "https://picsum.photos/400/250?random=4",
+    image: "/A4.jpeg",
     aiHint: "business conference"
   },
   {
