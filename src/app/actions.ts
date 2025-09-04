@@ -1,3 +1,4 @@
+
 'use server';
 
 import { generateSuccessStory } from '@/ai/flows/generate-success-story';
@@ -37,7 +38,7 @@ export async function generateStoryAction(
 }
 
 
-const ContactFormState = z.object({
+const FormState = z.object({
   success: z.boolean(),
   error: z.string().optional(),
 });
@@ -51,7 +52,7 @@ const contactSchema = z.object({
 
 export async function submitContactFormAction(
   formData: FormData
-): Promise<z.infer<typeof ContactFormState>> {
+): Promise<z.infer<typeof FormState>> {
   
   const rawFormData = Object.fromEntries(formData.entries());
   const parsed = contactSchema.safeParse(rawFormData);
@@ -70,6 +71,38 @@ export async function submitContactFormAction(
   // Simulate network delay
   await new Promise(resolve => setTimeout(resolve, 1000));
   
+  return {
+    success: true,
+  };
+}
+
+const volunteerSchema = z.object({
+  name: z.string().min(2),
+  email: z.string().email(),
+  phone: z.string().optional(),
+  motivation: z.string().min(20),
+});
+
+export async function submitVolunteerFormAction(
+  formData: FormData
+): Promise<z.infer<typeof FormState>> {
+  const rawFormData = Object.fromEntries(formData.entries());
+  const parsed = volunteerSchema.safeParse(rawFormData);
+
+  if (!parsed.success) {
+    console.log(parsed.error.flatten().fieldErrors)
+    return {
+      success: false,
+      error: 'Données du formulaire invalides. Veuillez corriger les erreurs et réessayer.',
+    };
+  }
+
+  // In a real application, this would save the application to a database
+  console.log('New volunteer application:', parsed.data);
+
+  // Simulate network delay
+  await new Promise(resolve => setTimeout(resolve, 1000));
+
   return {
     success: true,
   };

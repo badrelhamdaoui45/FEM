@@ -1,3 +1,4 @@
+
 "use client";
 
 import * as React from "react";
@@ -19,6 +20,7 @@ const navLinks = [
   { href: "/about", label: "À Propos" },
   { href: "/events", label: "Événements" },
   { href: "/resources", label: "Ressources" },
+  { href: "/volunteers", label: "Bénévoles" },
   { href: "/success-stories", label: "Histoires de Succès" },
   { href: "/contact", label: "Contact" },
 ];
