@@ -56,7 +56,7 @@ const events = [
     time: "10:00 - 11:30",
     location: "Parc de Rouelles",
     description: "Une séance en plein air pour se reconnecter à soi et à la nature.",
-    image: "https://picsum.photos/400/250?random=5",
+    image: "/A5.jpeg",
     aiHint: "yoga meditation"
   },
 ];
